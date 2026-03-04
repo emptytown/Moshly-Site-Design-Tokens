@@ -1,0 +1,99 @@
+/* ============================================
+   COMPONENTS - BUTTONS
+   ============================================ */
+
+/* Primary Button */
+.btn,
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: 14px 28px;
+  background: var(--gradient-subtle);
+  color: #fff;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-base);
+  border-radius: var(--radius-pill);
+  border: none;
+  cursor: pointer;
+  transition: opacity var(--duration-fast), transform var(--duration-fast);
+  white-space: nowrap;
+  font-family: var(--font-family-base);
+}
+
+.btn:hover,
+.btn-primary:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+.btn:active,
+.btn-primary:active {
+  transform: translateY(0);
+  opacity: 0.8;
+}
+
+/* Ghost Button */
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: 14px 28px;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-base);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  cursor: pointer;
+  transition: border-color var(--duration-fast), 
+              color var(--duration-fast), 
+              transform var(--duration-fast),
+              background var(--duration-fast);
+  font-family: var(--font-family-base);
+}
+
+.btn-ghost:hover {
+  border-color: var(--color-accent-primary);
+  color: var(--color-text-primary);
+  background: var(--color-accent-opacity-06);
+  transform: translateY(-1px);
+}
+
+/* Secondary Button */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: 14px 28px;
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-base);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  cursor: pointer;
+  transition: border-color var(--duration-fast), 
+              background var(--duration-fast),
+              transform var(--duration-fast);
+  font-family: var(--font-family-base);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-accent-primary);
+  background: rgba(107, 92, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Disabled state */
+.btn:disabled,
+.btn-primary:disabled,
+.btn-ghost:disabled,
+.btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}

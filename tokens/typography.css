@@ -1,0 +1,35 @@
+/* ============================================
+   MOSHLY DESIGN TOKENS - TYPOGRAPHY
+   ============================================ */
+:root {
+  /* === FONT FAMILIES === */
+  --font-family-base: "Inter", "SF Pro Text", system-ui, sans-serif;
+
+  /* === FONT SIZES === */
+  --font-size-xs: 11px;
+  --font-size-sm: 13px;
+  --font-size-small: 14px;
+  --font-size-base: 15px;
+  --font-size-body: 16px;
+  --font-size-lg: 18px;
+  --font-size-h3: 22px;
+  --font-size-h2: clamp(32px, 5vw, 52px);
+  --font-size-h1: clamp(48px, 8vw, 96px);
+
+  /* === FONT WEIGHTS === */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 800;
+  --font-weight-black: 900;
+
+  /* === LINE HEIGHTS === */
+  --line-height-body: 1.6;
+  --line-height-heading: 1.1;
+
+  /* === LETTER SPACING === */
+  --letter-spacing-normal: -0.02em;
+  --letter-spacing-tight: -0.04em;
+  --letter-spacing-wide: 0.01em;
+  --letter-spacing-uppercase: 0.15em;
+}

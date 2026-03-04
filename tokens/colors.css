@@ -1,0 +1,44 @@
+/* ============================================
+   MOSHLY DESIGN TOKENS - COLORS
+   ============================================ */
+:root {
+  /* === BACKGROUNDS === */
+  --color-bg-primary: #0E0F14;
+  --color-bg-secondary: #141624;
+  --color-bg-surface: #1B1E2E;
+
+  /* === TEXT / FOREGROUND === */
+  --color-text-primary: #E6E7EB;
+  --color-text-secondary: #A4A7B5;
+  --color-text-tertiary: #7B7F93;
+
+  /* === ACCENT / PRIMARY === */
+  --color-accent-primary: #6B5CFF;
+  --color-accent-hover: #7C6DFF;
+  --color-accent-muted: #4A4699;
+
+  /* === BORDERS === */
+  --color-border-subtle: #24273A;
+  --color-border-strong: #2D3048;
+
+  /* === SEMANTIC STATES === */
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-error: #F87171;
+
+  /* === GRADIENTS === */
+  --gradient-primary: linear-gradient(135deg, #6B5CFF 0%, #C026D3 50%, #00E5FF 100%);
+  --gradient-subtle: linear-gradient(135deg, #6B5CFF 0%, #C026D3 100%);
+  --gradient-glow: radial-gradient(ellipse at center, rgba(107, 92, 255, 0.3) 0%, transparent 70%);
+
+  /* === OVERLAY & BACKDROP === */
+  --color-overlay-dark: rgba(14, 15, 20, 0.7);
+  --color-accent-opacity-12: rgba(107, 92, 255, 0.12);
+  --color-accent-opacity-30: rgba(107, 92, 255, 0.3);
+  --color-accent-opacity-50: rgba(107, 92, 255, 0.5);
+  --color-accent-opacity-06: rgba(107, 92, 255, 0.06);
+  --color-accent-opacity-08: rgba(107, 92, 255, 0.08);
+  --color-accent-opacity-22: rgba(107, 92, 255, 0.22);
+  --color-magenta-opacity-15: rgba(192, 38, 211, 0.15);
+  --color-cyan-opacity-10: rgba(0, 229, 255, 0.1);
+}

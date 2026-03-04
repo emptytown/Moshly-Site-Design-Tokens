@@ -1,0 +1,104 @@
+/* ============================================
+   COMPONENTS - CARDS
+   ============================================ */
+
+/* Base Card */
+.card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 16px;
+  transition: border-color var(--duration-fast), 
+              background var(--duration-fast),
+              box-shadow var(--duration-fast);
+}
+
+.card:hover {
+  border-color: var(--color-accent-opacity-50);
+  box-shadow: 0 8px 32px rgba(107, 92, 255, 0.1);
+}
+
+.card .section-label {
+  margin-bottom: 8px;
+}
+
+/* Card Grid */
+.card-grid {
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  margin-top: 12px;
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.card-title {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.card-subtitle {
+  font-size: var(--font-size-small);
+  color: var(--color-text-secondary);
+  margin-top: 4px;
+}
+
+/* Card Body */
+.card-body {
+  padding: var(--space-md) 0;
+}
+
+/* Card Footer */
+.card-footer {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border-subtle);
+  display: flex;
+  gap: 8px;
+}
+
+/* Card Actions */
+.card-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+/* App Row (inside cards) */
+.app-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.app-row:last-child {
+  border-bottom: none;
+}
+
+/* Compact Card */
+.card-compact {
+  padding: 12px;
+  border-radius: var(--radius-md);
+}
+
+/* Interactive Card */
+.card-interactive {
+  cursor: pointer;
+}
+
+.card-interactive:hover {
+  border-color: var(--color-accent-primary);
+  transform: translateY(-2px);
+}

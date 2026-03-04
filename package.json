@@ -1,0 +1,33 @@
+{
+  "name": "@moshly/design-tokens",
+  "version": "1.0.0",
+  "description": "Moshly Design Tokens - CSS Design System for web projects",
+  "main": "moshly-web.css",
+  "style": "moshly-web.css",
+  "exports": {
+    ".": "./moshly-web.css",
+    "./tokens": "./moshly-tokens.css",
+    "./reset": "./css/base/reset.css",
+    "./buttons": "./css/components/buttons.css",
+    "./badges": "./css/components/badges.css",
+    "./cards": "./css/components/cards.css",
+    "./nav": "./css/components/nav.css"
+  },
+  "keywords": [
+    "design-tokens",
+    "css-variables",
+    "moshly",
+    "design-system",
+    "ui-framework"
+  ],
+  "author": "Moshly",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moshly/moshly-design-tokens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moshly/moshly-design-tokens/issues"
+  },
+  "homepage": "https://github.com/moshly/moshly-design-tokens#readme"
+}

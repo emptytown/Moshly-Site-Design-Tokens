@@ -1,0 +1,32 @@
+/* ============================================
+   MOSHLY DESIGN TOKENS - SPACING & SIZING
+   ============================================ */
+:root {
+  /* === SPACING SCALE === */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 120px;
+
+  /* === BORDER RADIUS === */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --radius-2xl: 16px;
+  --radius-pill: 100px;
+
+  /* === CONTAINER WIDTHS === */
+  --container-max-width: 1100px;
+  --container-padding: 40px;
+
+  /* === COMMON SIZING === */
+  --size-icon-sm: 7px;
+  --size-icon-md: 16px;
+  --size-icon-lg: 40px;
+  --size-avatar-sm: 40px;
+  --size-avatar-md: 84px;
+}
